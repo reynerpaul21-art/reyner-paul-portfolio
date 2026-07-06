@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reyner Paul | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <script>
+    function openSocialBox() {
+        document.getElementById("socialBox").style.display = "flex";
+    }
+    function closeSocialBox() {
+        document.getElementById("socialBox").style.display = "none";
+    }
+    </script>
+
+    <!-- ✅ ADD IMAGE RESIZE STYLES HERE -->
+    <style>
+        /* Resize and style your profile picture */
+        .hero-image {
+            width: 100%;
+            max-width: 450px; /* Adjust size here: 300px = smaller, 500px = bigger */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px; /* optional: soft rounded corners */
+            -webkit-mask-image: 
+                linear-gradient(to right, black 85%, transparent 100%),
+                linear-gradient(to left, black 85%, transparent 100%),
+                linear-gradient(to top, black 85%, transparent 100%),
+                linear-gradient(to bottom, black 85%, transparent 100%);
+            mask-image: 
+                linear-gradient(to right, black 85%, transparent 100%),
+                linear-gradient(to left, black 85%, transparent 100%),
+                linear-gradient(to top, black 85%, transparent 100%),
+                linear-gradient(to bottom, black 85%, transparent 100%);
+            -webkit-mask-composite: destination-in;
+            mask-composite: intersect;
+            filter: brightness(0.9) contrast(1.1);
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="logo">Reyner.</div>
+    <ul class="nav-menu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="contributions.html">Contributions</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Hi, I'm <span>Reyner Paul</span></h1>
+        <h2>IT Student</h2>
+        <p>I am an aspiring Frontend Developer who loves creating responsive and interactive websites. I write clean, efficient code and work hard to build modern, user-friendly web applications.</p>
+        <div class="hero-buttons">
+            <a href="https://www.facebook.com/profile.php?id=61573305293492" target="_blank" class="btn btn-primary">Hire Me</a>
+            <button onclick="openSocialBox()" class="btn btn-outline">Let's Talk</button>
+        </div>
+    </div>
+    <!-- ✅ Fixed image container name -->
+    <div class="hero-image">
+        <img src="image.png" alt="Profile">
+    </div>
+</section>
+
+<!-- ✅ POPUP WITH FULLY CLICKABLE LINKS -->
+<div id="socialBox" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 9999; align-items: center; justify-content: center;">
+    <div style="background: #0f141e; border: 2px solid #00ccff; border-radius: 8px; padding: 2.5rem; width: 90%; max-width: 420px; position: relative; box-shadow: 0 0 30px rgba(0,204,255,0.2);">
+        <span onclick="closeSocialBox()" style="position: absolute; right: 1rem; top: 0.5rem; font-size: 1.8rem; color: #b0b3b8; cursor: pointer; transition: 0.2s;" onmouseover="this.style.color='#00ccff'" onmouseout="this.style.color='#b0b3b8'">&times;</span>
+        
+        <h3 style="color: #00ccff; text-align: center; margin-bottom: 1.8rem; font-size: 1.6rem;">My Contact List</h3>
+
+        <div style="display: flex; flex-direction: column; gap: 1rem;">
+            <a href="https://www.facebook.com/profile.php?id=61573305293492" target="_blank" style="display: flex; align-items: center; gap: 0.8rem; padding: 0.9rem 1.2rem; background: #141b29; border-radius: 6px; color: #ffffff; text-decoration: none; border-left: 3px solid #00ccff; transition: 0.3s;" onmouseover="this.style.background='#1a2436'" onmouseout="this.style.background='#141b29'">
+                <i class="fab fa-facebook-f" style="color: #00ccff; font-size: 1.2rem;"></i>
+                Facebook
+            </a>
+
+            <a href="https://m.me/61573305293492" target="_blank" style="display: flex; align-items: center; gap: 0.8rem; padding: 0.9rem 1.2rem; background: #141b29; border-radius: 6px; color: #ffffff; text-decoration: none; border-left: 3px solid #00ccff; transition: 0.3s;" onmouseover="this.style.background='#1a2436'" onmouseout="this.style.background='#141b29'">
+                <i class="fab fa-facebook-messenger" style="color: #00ccff; font-size: 1.2rem;"></i>
+                Messenger
+            </a>
+
+            <!-- ✅ FIXED EMAIL LINK - now same style & clickable -->
+            <a href="mailto:reynerpaul4@gmail.com" style="display: flex; align-items: center; gap: 0.8rem; padding: 0.9rem 1.2rem; background: #141b29; border-radius: 6px; color: #ffffff; text-decoration: none; border-left: 3px solid #00ccff; transition: 0.3s; cursor: pointer;" onmouseover="this.style.background='#1a2436'" onmouseout="this.style.background='#141b29'">
+                <i class="fas fa-envelope" style="color: #00ccff; font-size: 1.2rem;"></i>
+                Email: reynerpaul4@gmail.com
+            </a>
+
+            <a href="tel:+639054956404" style="display: flex; align-items: center; gap: 0.8rem; padding: 0.9rem 1.2rem; background: #141b29; border-radius: 6px; color: #ffffff; text-decoration: none; border-left: 3px solid #00ccff; transition: 0.3s;" onmouseover="this.style.background='#1a2436'" onmouseout="this.style.background='#141b29'">
+                <i class="fas fa-phone" style="color: #00ccff; font-size: 1.2rem;"></i>
+                Phone: +63 905 495 6404
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>&copy; 2026 Reyner Paul. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
